@@ -1,0 +1,2 @@
+ Mean Value = 38.533
+ Standard Deviation = 25.291
